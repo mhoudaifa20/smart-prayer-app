@@ -1,0 +1,7 @@
+{
+  "name": "Smart Quran Global",
+  "description": "A comprehensive Islamic companion app featuring Quran, Prayer Times, Azkar, Community Stats, and an AI Assistant powered by Gemini.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
